@@ -1,0 +1,29 @@
+.bg{
+    background-color: lavender;
+    margin: 0;
+}
+.head{
+    padding: 20px;;
+    margin: 40px 0;
+    background-color: blue;
+    text-align: center;
+}
+.HeaderOne{
+    font-size: 32px;
+}
+ /*dividing the midpart into two parts*/
+.Midpart{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 250px;
+    margin: 22px
+}
+.main{
+    background-color: lightblue;
+    margin: 0;
+}
+.side{
+    background-color: green;
+}
+.Bottom{
+    background-color:red;
+}
