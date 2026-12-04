@@ -2,16 +2,32 @@
     background-color: lavender;
     margin: 0;
 }
+
+/*--------------------------the header--------------------------*/
 .head{
     padding: 20px;;
     margin: 40px 0;
-    background-color: blue;
+    background-color: rgb(18, 8, 9);
     text-align: center;
+    position: relative;
 }
 .HeaderOne{
-    font-size: 32px;
+    font-size: 40px;
+    font-family:"Pinyon Script", Times, serif, sans-serif;
+    color: rgb(220, 217, 250);
 }
- /*dividing the midpart into two parts*/
+.HeaderTwo{ 
+    position: absolute;
+    left: 800px;
+    top: 50%;
+    font-size: 15px;
+    font-family: "Bitcount Grid Double", Times, serif, sans-serif;
+    color:rgb(208, 213, 246)
+}
+
+/*--------------------------the midpart--------------------------*/
+
+/*dividing the midpart into two parts*/
 .Midpart{
     display: grid;
     grid-template-columns: minmax(0, 1fr) 250px;
