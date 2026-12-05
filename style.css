@@ -1,15 +1,19 @@
-.bg{
+.whole{
     background-color: lavender;
     margin: 0;
+    font-family: "Bpmf Zihi Kai Std", Times, serif, sans-serif;
 }
 
 /*--------------------------the header--------------------------*/
 .head{
-    padding: 20px;;
+    padding: 15px;
     margin: 40px 0;
     background-color: rgb(18, 8, 9);
     text-align: center;
     position: relative;
+    box-shadow: 0 1px 10px 10px black;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white
 }
 .HeaderOne{
     font-size: 40px;
@@ -33,11 +37,14 @@
     grid-template-columns: minmax(0, 1fr) 250px;
     margin: 22px
 }
-.main{
-    background-color: lightblue;
-    margin: 0;
+main{
+    border: 20px;
+    background-color: white;
+    padding-left: 30px;
+    box-shadow: 1px 1px 15px 5px black;
+    border: dashed 3px;
 }
-.side{
+aside{
     background-color: green;
 }
 .Bottom{
