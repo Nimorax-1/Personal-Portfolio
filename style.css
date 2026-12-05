@@ -3,6 +3,9 @@
     margin: 0;
     font-family: "Bpmf Zihi Kai Std", Times, serif, sans-serif;
 }
+p{
+    line-height: 1.5;
+}
 
 /*--------------------------the header--------------------------*/
 .head{
@@ -35,14 +38,19 @@
 .Midpart{
     display: grid;
     grid-template-columns: minmax(0, 1fr) 250px;
-    margin: 22px
+    margin: 30px;
+    margin-top: 70px;
 }
 main{
+     display: grid;
+    grid-template-columns: minmax(0, 1fr) 250px;
+   
     border: 20px;
     background-color: white;
     padding-left: 30px;
     box-shadow: 1px 1px 15px 5px black;
-    border: dashed 3px;
+    border-top-left-radius:20px;
+    border-bottom-left-radius:20px;
 }
 aside{
     background-color: green;
