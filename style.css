@@ -2,6 +2,7 @@
     background-color: lavender;
     margin: 0;
     font-family: "Bpmf Zihi Kai Std", Times, serif, sans-serif;
+    object-fit: cover;
 }
 p{
     line-height: 1.5;
@@ -57,8 +58,28 @@ main{
 }
 .Main-Right{
     border: 1px solid cyan;
-    padding: 20px;
-    margin: 20px;
+    padding-top: none;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+.Text1{
+    font-family: "Playwrite AU SA Guides";
+    font-size: xx-large;
+    font-weight: light;
+}
+.Text2{
+    padding-right: 20px;
+    text-align: right;
+}
+.Text3{
+    margin-left: -35px;
+}
+.Main-Right img {
+    object-fit: cover;
+}
+.Main-Left img {
+    object-fit: cover;
+    margin-left: -30px;
 }
 aside{
     background-color: green;
@@ -66,3 +87,18 @@ aside{
 .Bottom{
     background-color:red;
 }
+/*================  I used AI for this block below  ===============*/
+@media (max-width: 760px){
+    .HeaderTwo{
+        position: static;
+        display: inline-block;
+        margin-left: 0.5em;
+    }
+    .Midpart{
+        grid-template-columns: minmax(0, 1fr);
+    }
+    main{
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+/*================================================================*/
