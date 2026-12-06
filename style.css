@@ -43,7 +43,7 @@ p{
 }
 main{
      display: grid;
-    grid-template-columns: minmax(0, 1fr) 250px;
+    grid-template-columns: minmax(0, 1fr) 350px;
    
     border: 20px;
     background-color: white;
@@ -51,6 +51,14 @@ main{
     box-shadow: 1px 1px 15px 5px black;
     border-top-left-radius:20px;
     border-bottom-left-radius:20px;
+}
+.Main-Left{
+    border: 1px solid black;
+}
+.Main-Right{
+    border: 1px solid cyan;
+    padding: 20px;
+    margin: 20px;
 }
 aside{
     background-color: green;
