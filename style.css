@@ -16,8 +16,7 @@ p{
     text-align: center;
     position: relative;
     box-shadow: 0 1px 10px 10px black;
-    border-top: 1px solid white;
-    border-bottom: 1px solid white
+
 }
 .HeaderOne{
     font-size: 40px;
@@ -74,6 +73,24 @@ main{
 .Text3{
     margin-left: -35px;
 }
+.Text4{
+    margin-right: -150px;
+}
+.Text4-1{
+    font-family: "Elsie";
+    font-size: larger;
+}
+.Text5{
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: -43px;
+    margin-left: 40px;
+}
+.Text6{
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: -43px;
+    margin-right: 40px;
+    margin-left: -300px
+}
 .Main-Right img {
     object-fit: cover;
 }
@@ -86,6 +103,12 @@ aside{
 }
 .Bottom{
     background-color:red;
+}
+.design1{
+    height: 500px;
+    width: 270px;
+    margin-left: 75px;
+    margin-bottom: -50px;
 }
 /*================  I used AI for this block below  ===============*/
 @media (max-width: 760px){
