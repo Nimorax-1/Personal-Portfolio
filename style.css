@@ -89,7 +89,14 @@ main{
     font-family: 'Times New Roman', Times, serif;
     margin-top: -43px;
     margin-right: 40px;
-    margin-left: -300px
+    margin-left: -300px;
+    text-align: right;
+} 
+.Text7{
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: -43px;
+    margin-left: 40px;
+    margin-right: -30px;
 }
 .Main-Right img {
     object-fit: cover;
@@ -98,17 +105,44 @@ main{
     object-fit: cover;
     margin-left: -30px;
 }
+.design1{
+    height: 500px;
+    width: 270px;
+    margin-left: 75px;
+    margin-bottom: -50px;   
+}
+.Main-Left .Sketchimg1{
+    margin-left: 70px;
+}
+.Main-Left .Sketchimg2{
+    margin-left: 370px;
+    margin-top: -20px
+}
+.Main-Left .Sketchimg3{
+    margin-left: 670px;
+    margin-top: -20px;
+    margin-bottom: -210px;
+}
+.Main-Left .Photography1{
+    margin-left: 120px;
+    margin-top: 60px;
+    margin-bottom: 10px;
+}
+.Main-Left .Photography2{
+    margin-left:;
+    margin-top:;
+    margin-bottom:;
+}
+.Main-Left .Photography3{
+    margin-left:;
+    margin-top:;
+    margin-bottom:;
+}
 aside{
     background-color: green;
 }
 .Bottom{
     background-color:red;
-}
-.design1{
-    height: 500px;
-    width: 270px;
-    margin-left: 75px;
-    margin-bottom: -50px;
 }
 /*================  I used AI for this block below  ===============*/
 @media (max-width: 760px){
