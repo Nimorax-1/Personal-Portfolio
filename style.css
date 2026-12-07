@@ -53,18 +53,17 @@ main{
     border-bottom-left-radius:20px;
 }
 .Main-Left{
-    border: 1px solid black;
+    border: none;
 }
 .Main-Right{
-    border: 1px solid cyan;
     padding-top: none;
     padding-left: 5px;
     padding-right: 5px;
 }
 .Text1{
-    font-family: "Playwrite AU SA Guides";
-    font-size: xx-large;
-    font-weight: light;
+    font-family: "Rubik Broken Fax";
+    font-size: 40px;
+    font-weight: lighter;
 }
 .Text2{
     padding-right: 20px;
@@ -98,12 +97,18 @@ main{
     margin-left: 40px;
     margin-right: -30px;
 }
+.Text8{
+    text-align: center;
+    margin-left: px;
+}
 .Main-Right img {
     object-fit: cover;
+    box-shadow: 0 1px 10px 2px grey;
 }
 .Main-Left img {
     object-fit: cover;
     margin-left: -30px;
+    box-shadow: 0 1px 10px 2px grey;
 }
 .design1{
     height: 500px;
@@ -116,7 +121,7 @@ main{
 }
 .Main-Left .Sketchimg2{
     margin-left: 370px;
-    margin-top: -20px
+    margin-top: -20px;
 }
 .Main-Left .Sketchimg3{
     margin-left: 670px;
@@ -124,19 +129,19 @@ main{
     margin-bottom: -210px;
 }
 .Main-Left .Photography1{
-    margin-left: 120px;
-    margin-top: 60px;
-    margin-bottom: 10px;
+    margin-left: 50px;
+    margin-top: 30px;
+    margin-bottom: 30px;
 }
 .Main-Left .Photography2{
-    margin-left:;
-    margin-top:;
-    margin-bottom:;
+    margin-left:288px;
+    margin-top: -280px;
+    margin-bottom:10px;
 }
 .Main-Left .Photography3{
-    margin-left:;
-    margin-top:;
-    margin-bottom:;
+    margin-left:-31px;
+    margin-top: -270px;
+    margin-bottom:10px;
 }
 aside{
     background-color: green;
