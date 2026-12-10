@@ -102,6 +102,7 @@ main{
     margin-left: 250px;
     margin-right: -50px;
     margin-top: -43px;
+    margin-bottom: -50px;
 }
 .Main-Right img {
     object-fit: cover;
@@ -126,11 +127,13 @@ main{
     margin-left: -px;
     margin-top: none;
     margin-bottom: -200px;
+    box-shadow: none;
 }
 .Main-Left .design3{
     margin-left: 650px;
     margin-top: -373px;
     margin-bottom: -20px;
+    box-shadow: none;
 }
 .Main-Left .Sketchimg1{
     margin-left: 70px;
