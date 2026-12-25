@@ -38,6 +38,7 @@ p{
 .Midpart{
     display: grid;
     grid-template-columns: minmax(0, 1fr) 250px;
+
     margin-top: 70px;
 }
 main{
@@ -46,7 +47,7 @@ main{
     border: 20px;
     background-color: white;
     padding-left: 30px;
-    box-shadow: 1px 1px 15px 5px white;
+    box-shadow: 2px 2px 15px 5px white;
     border-top-left-radius:20px;
     border-bottom-left-radius:20px;
 }
@@ -59,9 +60,10 @@ main{
     padding-right: 5px;
 }
 .Text1{
-    font-family: "Rubik Broken Fax";
+    font-family: "Cinzel";
     font-size: 40px;
     font-weight: lighter;
+    text-shadow: 10px 0px 20px black;
 }
 .Text2{
     padding-right: 20px;
@@ -72,10 +74,6 @@ main{
 }
 .Text4{
     margin-right: -150px;
-}
-.Text4-1{
-    font-family: "Elsie";
-    font-size: larger;
 }
 .Text5{
     font-family: 'Times New Roman', Times, serif;
@@ -125,6 +123,7 @@ main{
 }
 .Main-Right .Myself {
     box-shadow: none;
+    margin-top: -65px;
 }
 .Main-Right .design1{
     height: 500px;
@@ -140,7 +139,7 @@ main{
     box-shadow: none;
 }
 .Main-Left .design3{
-    margin-left: 650px;
+    margin-left: 690px;
     margin-top: -373px;
     margin-bottom: -20px;
     box-shadow: none;
@@ -163,7 +162,7 @@ main{
     margin-bottom: 30px;
 }
 .Main-Left .Photography2{
-    margin-left:288px;
+    margin-left: 350px;
     margin-top: -280px;
     margin-bottom:10px;
 }
@@ -188,11 +187,52 @@ main{
     margin-top: -120px;
     padding-bottom: 250px;
 }
-aside{
+.Midpart aside{
     background-color: green;
+    margin-top: -65px;
 }
 .Bottom{
-    background-color:red;
+    background-color: black;
+    color: white;
+    padding-bottom: 9%;
+}
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    font-family: bitcount grid double;
+    font-size: small;
+}
+.links div + div{
+    border-left: 2px dotted white;
+    padding-left: 110px;
+}
+.fa-instagram{
+    font-size: 30px;
+    background: linear-gradient(
+        45deg,
+        purple,
+        magenta,
+        orange,
+        yellow
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent; 
+}
+.fa-whatsapp{
+    font-size: 30px;
+    color: limegreen
+}
+.fa-youtube{
+    font-size: 25px;
+    color: red;
+}
+.fa-phone{
+    font-size: 25px;
+    color: white;
 }
 /*================  I used AI for this block below  ===============*/
 @media (max-width: 760px){
