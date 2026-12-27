@@ -4,18 +4,27 @@
     font-family: "Bpmf Zihi Kai Std", Times, serif, sans-serif;
     object-fit: cover;
 }
+.background{
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    z-index: -1;
+}
 p{
     line-height: 1.5;
 }
 
 /*--------------------------the header--------------------------*/
 .head{
-    padding: 15px;
-    margin: 40px 0;
-    background-color: rgb(18, 8, 9);
+    padding: 17px;
+    margin-top: 45px;
+    margin-bottom: -6px;
+    background-color: rgb(23, 27, 32);
     text-align: center;
     position: relative;
-    box-shadow: 0 1px 10px 10px black;
+    box-shadow: 0 2px 20px 10px rgb(44, 44, 44);
 
 }
 .HeaderOne{
@@ -38,13 +47,11 @@ p{
 .Midpart{
     display: grid;
     grid-template-columns: minmax(0, 1fr) 250px;
-
     margin-top: 70px;
 }
 main{
      display: grid;
     grid-template-columns: minmax(0, 1fr) 350px;
-    border: 20px;
     background-color: white;
     padding-left: 30px;
     box-shadow: 2px 2px 15px 5px white;
@@ -60,7 +67,7 @@ main{
     padding-right: 5px;
 }
 .Text1{
-    font-family: "Cinzel";
+    font-family: "Bitcount grid double";
     font-size: 40px;
     font-weight: lighter;
     text-shadow: 10px 0px 20px black;
@@ -144,20 +151,20 @@ main{
     margin-bottom: -20px;
     box-shadow: none;
 }
-.Main-Left .Sketchimg1{
-    margin-left: 70px;
+.Main-Left .Sketching1{
+    margin-left: 140px;
 }
-.Main-Left .Sketchimg2{
-    margin-left: 370px;
+.Main-Left .Sketching2{
+    margin-left: 440px;
     margin-top: -20px;
 }
-.Main-Left .Sketchimg3{
-    margin-left: 670px;
+.Main-Left .Sketching3{
+    margin-left: 740px;
     margin-top: -20px;
     margin-bottom: -210px;
 }
 .Main-Left .Photography1{
-    margin-left: 50px;
+    margin-left: 100px;
     margin-top: 30px;
     margin-bottom: 30px;
 }
@@ -169,7 +176,7 @@ main{
 .Main-Left .Photography3{
     margin-left:-31px;
     margin-top: -270px;
-    margin-bottom:10px;
+    margin-bottom: 10px;
 }
 .Main-Left .Certificate1{
     margin-left: 59px;
@@ -190,11 +197,24 @@ main{
 .Midpart aside{
     background-color: green;
     margin-top: -65px;
+    padding-bottom: 65px;
+    ;
+}
+footer{
+    position: relative;
+}
+.FooterBG{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
 }
 .Bottom{
-    background-color: black;
     color: white;
     padding-bottom: 9%;
+    margin-top: -23px;
 }
 .links{
     display: flex;
