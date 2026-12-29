@@ -14,23 +14,190 @@
 }
 p{
     line-height: 1.5;
+    animation: Pop 0.5s ease-in both;
+    animation-timeline: view();
+    animation-range: cover 0px cover 250px;
+}
+.Main-Left h1{
+    animation: h1-left 3s ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 10px cover 250px;
+}
+.Main-Right h1{
+    animation: h1-right 3s ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 10px cover 250px;
+}
+/*--------------------Animation-Keyframes----------------------*/
+@keyframes Header{
+    0%{
+        opacity: 0%;
+        transform: translateX(-600px)
+    }
+    30%{
+        opacity: 1;
+    }
+    60%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+@keyframes Opacity{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+@keyframes Pop{
+    from{
+        opacity: 0;
+        scale: 0.95;
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+}
+@keyframes Text1{
+    0%{
+        opacity: 0;
+        transform: translateX(-100px);
+        scale: 130%;
+    }
+    100%{
+        opacity: 100%;
+        transform: translateX(50px);
+        scale: 130%;
+    }
+}
+@keyframes h1-left{
+    0%{
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    100%{
+        opacity: 100%;
+        transform: translateX(0);
+    }
+}
+@keyframes h1-right{
+    0%{
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    100%{
+        opacity: 100%;
+        transform: translateX(0);
+    }
 }
 
+@keyframes Slidedown {
+    0%{
+        opacity: 50%;
+        transform: translateY(-230px) rotateX(90deg);
+    }
+    30%{
+        opacity: 1;
+        transform: translateY(-100px) rotateX(50deg);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0) rotateX(0deg);
+    }
+}
+@keyframes Right-Sideways1{
+    0%{
+        transform: translateX(-100%);
+    }
+    100%{
+        transform: translateX(100%);
+    }
+}
+@keyframes Right-Sideways2{
+    0%{
+        transform: translateX(-200%);
+    }
+    100%{
+        transform: translateX(0%);
+    }
+}
+@keyframes aside{
+    from{
+        transform: translateY(0)
+    }
+    to{
+        transform: translateY(23.8%);
+    }
+}
+@keyframes ToRightView{
+    from{
+        transform: translateX(-100%);
+    }
+    to{
+        transform: translateX(0);
+    }
+}
+@keyframes ToLeftView{
+    from{
+        transform: translateX(100%);
+    }
+    to{
+        transform: translateX(0);
+    }
+}
+@keyframes ToUpView{
+    from{
+        transform: translateY(100%);
+    }
+    to{
+        transform: translateY(0);
+    }
+}
+@keyframes ToSizeView{
+    from{
+        scale: 0.90;
+        opacity: 75%;
+    }
+    to{
+        scale: 1;
+        opacity: 100%;
+    }
+}
+@keyframes Bottom{
+    from{
+        opacity: 50%;
+        scale: 0.998;
+    }
+    to{
+        opacity: 100%;
+        scale: 1;
+    }
+}
 /*--------------------------the header--------------------------*/
 .head{
     padding: 17px;
+    padding-left: 0;
+    padding-right: 0;
     margin-top: 45px;
     margin-bottom: -6px;
     background-color: rgb(23, 27, 32);
     text-align: center;
     position: relative;
     box-shadow: 0 2px 20px 10px rgb(44, 44, 44);
-
+    z-index: 2;
+    animation: Header 1s ease-out;
+    color: white;
 }
 .HeaderOne{
     font-size: 40px;
     font-family:"Pinyon Script", Times, serif, sans-serif;
     color: rgb(220, 217, 250);
+    animation: Opacity 0.5s ease-in 1s both;
 }
 .HeaderTwo{ 
     position: absolute;
@@ -38,8 +205,46 @@ p{
     top: 50%;
     font-size: 15px;
     font-family: "Bitcount Grid Double", Times, serif, sans-serif;
-    color:rgb(208, 213, 246)
+    color:rgb(208, 213, 246);
+    animation: Opacity 0.5s ease-in 1s both;
 }
+.head .Header_Border1{
+    display: flex;
+    overflow: hidden;
+    animation: Opacity 1s ease-in 1s both;
+}
+.head .Header_Border1-1{
+    flex-shrink: 0;
+    font-family: "Bitcount Grid Double";
+    white-space: nowrap;
+    width: max-content;
+    animation: Right-Sideways1 20s both infinite linear;
+}
+.head .Header_Border1-2{
+    font-family: "Bitcount Grid Double";
+    white-space: nowrap;
+    animation: Right-Sideways2 20s both -10s infinite linear;
+}
+.head .Header_Border2{
+    display: flex;
+    overflow: hidden;
+    animation: Opacity 1s ease-in 1s both;
+}
+.head .Header_Border2-1{
+    flex-shrink: 0;
+    font-family: "Bitcount Grid Double";
+    white-space: nowrap;
+    width: max-content;
+    animation: Right-Sideways1 20s linear both infinite reverse;
+}
+.head .Header_Border2-2{
+    font-family: "Bitcount Grid Double";
+    white-space: nowrap;
+    animation: Right-Sideways2 20s linear -10s  infinite reverse;
+}
+
+
+
 
 /*--------------------------the midpart--------------------------*/
 
@@ -47,7 +252,10 @@ p{
 .Midpart{
     display: grid;
     grid-template-columns: minmax(0, 1fr) 250px;
-    margin-top: 70px;
+    margin-top: 5px;
+    padding-top: 65px;
+    animation: Opacity 0.25s ease-in both;
+    overflow-y: clip;
 }
 main{
      display: grid;
@@ -67,12 +275,15 @@ main{
     padding-right: 5px;
 }
 .Text1{
-    font-family: "Bitcount grid double";
+    display: inline-block;
+    font-family: "Bitcount rid double";
     font-size: 40px;
     font-weight: lighter;
     text-shadow: 10px 0px 20px black;
+    animation: Text1 2s ease-in-out both;
 }
 .Text2{
+    display: inline-block;
     padding-right: 20px;
     text-align: right;
 }
@@ -131,6 +342,12 @@ main{
 .Main-Right .Myself {
     box-shadow: none;
     margin-top: -65px;
+    animation: Slidedown 1.5s ease-in-out 1.5s both;
+}
+.Main-Left .Random{
+    animation: ToRightView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 400px;
 }
 .Main-Right .design1{
     height: 500px;
@@ -138,55 +355,88 @@ main{
     margin-left: 75px;
     margin-bottom: -50px;   
     box-shadow: none;
+    animation: ToLeftView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 500px;
 }
 .Main-Left .design2{
     margin-left: -px;
     margin-top: none;
     margin-bottom: -200px;
     box-shadow: none;
+    animation: ToRightView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 250px cover 450px;
 }
 .Main-Left .design3{
     margin-left: 690px;
     margin-top: -373px;
     margin-bottom: -20px;
     box-shadow: none;
+    animation: ToLeftView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 400px cover 600px;
 }
 .Main-Left .Sketching1{
     margin-left: 140px;
+    animation: ToUpView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 500px;
 }
 .Main-Left .Sketching2{
     margin-left: 440px;
     margin-top: -20px;
+    animation: ToUpView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 500px;
 }
 .Main-Left .Sketching3{
     margin-left: 740px;
     margin-top: -20px;
     margin-bottom: -210px;
+    animation: ToUpView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 300px;
 }
 .Main-Left .Photography1{
     margin-left: 100px;
     margin-top: 30px;
     margin-bottom: 30px;
+    animation: ToUpView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 500px;
 }
 .Main-Left .Photography2{
     margin-left: 350px;
     margin-top: -280px;
     margin-bottom:10px;
+    animation: ToLeftView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 500px;
 }
 .Main-Left .Photography3{
     margin-left:-31px;
     margin-top: -270px;
     margin-bottom: 10px;
+    animation: ToRightView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 500px;
 }
 .Main-Left .Certificate1{
     margin-left: 59px;
     margin-top: -100px;
     margin-bottom: 0px;
+    animation: ToSizeView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 300px;
 }
 .Main-Left .Certificate2{
     margin-left: 450px;
     margin-top: -375px;
     margin-bottom: 0px;
+    animation: ToSizeView ease-in-out both;
+    animation-timeline: view();
+    animation-range: cover 20px cover 500px;
 }
 .Text9-1 .Repo1{
     display: inline-block;
@@ -195,13 +445,23 @@ main{
     padding-bottom: 250px;
 }
 .Midpart aside{
-    background-color: green;
     margin-top: -65px;
     padding-bottom: 65px;
-    ;
+    animation: aside linear both;
+    animation-timeline: view();
+    animation-range: contain 0 contain 3000px;
+}
+.Poster{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: Opacity 0.5s ease-in 1s both;
 }
 footer{
     position: relative;
+}
+footer p{
+    animation: none;
 }
 .FooterBG{
     position: absolute;
@@ -216,13 +476,14 @@ footer{
     padding-bottom: 9%;
     margin-top: -23px;
 }
-.links{
+.Bottom .links{
     display: flex;
     align-items: center;
     justify-content: space-around;
     gap: 30px;
     font-family: bitcount grid double;
     font-size: small;
+    animation: Bottom 0.5s ease-in-out both infinite alternate;
 }
 .links div + div{
     border-left: 2px dotted white;
