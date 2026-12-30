@@ -199,15 +199,6 @@ p{
     color: rgb(220, 217, 250);
     animation: Opacity 0.5s ease-in 1s both;
 }
-.HeaderTwo{ 
-    position: absolute;
-    left: 800px;
-    top: 50%;
-    font-size: 15px;
-    font-family: "Bitcount Grid Double", Times, serif, sans-serif;
-    color:rgb(208, 213, 246);
-    animation: Opacity 0.5s ease-in 1s both;
-}
 .head .Header_Border1{
     display: flex;
     overflow: hidden;
@@ -256,9 +247,10 @@ p{
     padding-top: 65px;
     animation: Opacity 0.25s ease-in both;
     overflow-y: clip;
+    overflow-x: clip;
 }
 main{
-     display: grid;
+    display: grid;
     grid-template-columns: minmax(0, 1fr) 350px;
     background-color: white;
     padding-left: 30px;
@@ -324,11 +316,20 @@ main{
     font-family: "Silkscreen";
     font-size: 35px;
     letter-spacing: 5px;
-    margin-top: 50px;
+    margin-top: 65px;
 }
 .Text9-1{
     margin-right: -250px;
     margin-bottom: -180px;
+    
+}
+.Text9-1 .Repo1 {
+    display: inline-block;
+    margin-left: 610px;
+    margin-top: -120px;
+}
+.CodingProjects{
+    padding-bottom: 210px;
 }
 .Main-Right img {
     object-fit: cover;
@@ -438,12 +439,7 @@ main{
     animation-timeline: view();
     animation-range: cover 20px cover 500px;
 }
-.Text9-1 .Repo1{
-    display: inline-block;
-    margin-left: 610px;
-    margin-top: -120px;
-    padding-bottom: 250px;
-}
+
 .Midpart aside{
     margin-top: -65px;
     padding-bottom: 65px;
